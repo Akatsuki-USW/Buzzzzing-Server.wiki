@@ -1,5 +1,7 @@
 ## AWS
-시드니 -> 서울
+region : 시드니 -> 서울
+
+subnet : RDS, S3가 외부의 요청에 응답해선 안 됨. 우리 EC2 subnet에만 응답하도록 수정
 
 ## CICD
 :exclamation: develop 브랜치와 master 브랜치의 내용이 다른게 편함.
