@@ -24,6 +24,14 @@ on:
           YAML_FILE_NAME: application-prod.yml
 ```
 
+## 찐 DB 메뉴얼 (Django 서버와 완.벽.도.킹)
+
+1. RDS 테이블 초기화
+2. location_category, spot_category 더미 데이터 생성
+3. 재희: Django 서버 실행 -> 로케이션 다 넣음 -> 따로 만든 SQL로 로케이션 카테고리 연결해줌
+4. 혼잡도 API 호출 -> congestion, 일간 통계, 주간 통계 적재 시작
+5. 원석: 로케이션 확인
+
 ## release
 release를 해보자.
 이유 : 멋
